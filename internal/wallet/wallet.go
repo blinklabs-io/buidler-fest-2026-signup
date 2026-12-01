@@ -184,5 +184,5 @@ func GenerateNewWallet(network string) (*Wallet, error) {
 
 // SaveMnemonicToFile saves the mnemonic to a file
 func (w *Wallet) SaveMnemonicToFile(path string) error {
-	return os.WriteFile(path, []byte(w.Mnemonic), 0600)
+	return os.WriteFile(path, []byte(w.Mnemonic), 0o600)
 }

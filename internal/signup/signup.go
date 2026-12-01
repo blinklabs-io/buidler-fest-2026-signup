@@ -264,7 +264,6 @@ func buildSignupTx(
 	issuerState *UTxO.UTxO,
 	ticketCounter int,
 ) (*apollo.Apollo, string, error) {
-
 	// Create Apollo builder with appropriate chain context
 	var builder *apollo.Apollo
 
